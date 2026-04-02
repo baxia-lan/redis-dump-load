@@ -1,0 +1,13 @@
+"""redis-dump-load Python wheel — migrated from rules/redis-dump-load.mk."""
+
+load("//rules/bazel/wheel:wheel.bzl", "sonic_wheel")
+
+package(default_visibility = ["//visibility:public"])
+
+sonic_wheel(
+    name = "redis_dump_load_wheel",
+    distribution = "redis-dump-load",
+    version = "1.1",
+    summary = "Redis database dump and load utility.",
+    visibility = ["//visibility:public"],
+)
